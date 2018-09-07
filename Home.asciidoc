@@ -1,6 +1,6 @@
 **Team Features**
- 1. Suggestion
- 2. Checkpoint
+ 1.  Suggestion
+ 2.  Checkpoint
  - Comment
 
 GET /suggest/{studentId}/{videoId}
