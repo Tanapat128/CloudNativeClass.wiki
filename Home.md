@@ -1,8 +1,9 @@
 **Team Features**
  1. Suggestion
  2. Checkpoint
- - Comment
+ 3. Comment
 
+_**Suggestion**_
 GET /suggest/{studentId}/{videoId}
 	Res: videoList: [{
 		videoId: int
