@@ -11,7 +11,7 @@ _**Suggestion**_
 		Lecturer: String
 		videoThumnail: String
         }]
-GET /comment/{videoId}
+**GET /comment/{videoId}**
 	Res: commentId: [{
 		commentId: int
 		Content: String
