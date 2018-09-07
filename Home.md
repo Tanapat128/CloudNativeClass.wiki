@@ -4,13 +4,13 @@
  3. Comment
 
 _**Suggestion**_
-GET /suggest/{studentId}/{videoId}
+**GET /suggest/{studentId}/{videoId}**
 	Res: videoList: [{
 		videoId: int
 		videoName: String
 		Lecturer: String
 		videoThumnail: String
-}]
+        }]
 GET /comment/{videoId}
 	Res: commentId: [{
 		commentId: int
